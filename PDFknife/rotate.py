@@ -17,7 +17,6 @@ def rotate(filename, angle=90, output=None):
     for page in reader.pages:
         page.rotate(angle)
         writer.add_page(page)
-        writer.add_page(page)
 
     with open(output, 'wb') as f:
         writer.write(f)
