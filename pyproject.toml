@@ -28,6 +28,9 @@ dependencies = [
     "pypdf>=4.2.0",
 ]
 
+[dependency-groups]
+dev = ["bumpver"]
+
 [project.urls]
 Homepage = "https://github.com/sciunto-org/PDFknife"
 
@@ -59,9 +62,10 @@ tag_message = "v{new_version}"
 commit = true
 tag = true
 push = true
+pre_commit_hook = "scripts/pre-bump.sh"
 
 [tool.bumpver.file_patterns]
 "pyproject.toml" = [
     'current_version = "{version}"',
-    'version = "{version}"',
+    '^version = "{version}"$',
 ]

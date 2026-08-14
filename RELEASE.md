@@ -3,8 +3,7 @@ How to release
 
 * Update CHANGELOG
 * Bump version with bumpver:
-    pip install bumpver
-    bumpver update --patch
+    uv run bumpver update --patch
 * Send the package on pypi
-    pip install build twine
-    rm -rf dist/ && python -m build && twine upload dist/*
+    rm -rf dist/ && uv build
+    uv tool run twine upload dist/*

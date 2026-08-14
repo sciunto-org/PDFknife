@@ -15,6 +15,13 @@ The project is available on pypi: https://pypi.org/project/PDFknife/
 
     pip install PDFknife
 
+# Development
+
+Create a virtual environment with uv and install the project and dev dependencies:
+
+    uv sync
+    uv run pdfknife-A5 --help
+
 
 # Tools
 
