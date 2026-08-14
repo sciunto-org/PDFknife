@@ -1,8 +1,13 @@
+2026.08.14.0
+============
+
+* FIX: rotate no longer duplicates pages
+
+
 2026.07.28.1
 ============
 
 * FIX: bumpver now handles correctly versions
-* FIX: rotate no longer duplicates pages
 
 2026.07.28.0
 ============
