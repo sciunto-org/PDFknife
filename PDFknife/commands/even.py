@@ -6,8 +6,8 @@ from PDFknife import even_page
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Extract only even pages from a PDF',
-        epilog='Outputs even-numbered pages (2, 4, 6...) as a new PDF.')
+        description='Add a blank page if the PDF has an odd number of pages',
+        epilog='The output always has an even number of pages: if the input has an odd count, a blank page (sized like page 1) is appended.')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')

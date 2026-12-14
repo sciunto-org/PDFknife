@@ -29,7 +29,7 @@ Create a virtual environment with uv and install the project and dev dependencie
 * `pdfknife-A5` -- Arrange two A5 pages side by side on A4 paper
 * `pdfknife-clean` -- Recompress and clean a PDF with Ghostscript
 * `pdfknife-cut` -- Cut margin marks and toolbox artefacts off a PDF
-* `pdfknife-even` -- Extract only even pages from a PDF
+* `pdfknife-even` -- Add a blank page if the PDF has an odd number of pages
 * `pdfknife-extract` -- Extract embedded images and fonts from a PDF
 * `pdfknife-margin` -- Add a white margin around PDF pages
 * `pdfknife-merge` -- Merge several PDF files into one
