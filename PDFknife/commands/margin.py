@@ -7,7 +7,7 @@ from PDFknife import margin
 def main():
     parser = argparse.ArgumentParser(
         description='Add a white margin around PDF pages',
-        epilog='Uses pdfjam --trim with --clip false to add margin. Default: 10 mm.')
+        epilog='Default: 10 mm.')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')

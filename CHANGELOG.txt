@@ -12,6 +12,7 @@ UNRELEASED
 * API: drop the -o option from A5, clean, cut, even, margin, recto, reverse, rotate, trim (output is always PREFIX-<input>)
 * NEW: A5, clean, cut, even, margin, recto, reverse, rotate, trim now accept multiple input files
 * FIX: merge no longer selects mutool (not supported) as backend
+* MAINT: uniform --help (behavior-only epilogs, consistent positional help)
 
 
 2026.08.14.0

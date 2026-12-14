@@ -7,7 +7,7 @@ from PDFknife import extract
 def main():
     parser = argparse.ArgumentParser(
         description='Extract embedded images and fonts from a PDF',
-        epilog='Uses mutool. Images and fonts are saved in the current directory.')
+        epilog='Images and fonts are saved in the current directory.')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')

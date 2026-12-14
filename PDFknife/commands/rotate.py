@@ -6,8 +6,7 @@ from PDFknife import rotate
 
 def main():
     parser = argparse.ArgumentParser(
-        description='Rotate all pages of a PDF by a given angle',
-        epilog='Uses mutool clean -R or pdftk. Angles: 0, 90, 180, 270 (clockwise).')
+        description='Rotate all pages of a PDF by a given angle')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')

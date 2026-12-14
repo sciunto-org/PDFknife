@@ -11,7 +11,7 @@ def main():
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')
-    parser.add_argument('pdf', metavar='PDF', help='input PDF file(s)', nargs='+')
+    parser.add_argument('pdf', metavar='PDF', nargs='+', help='input PDF file(s)')
     parser.add_argument('-l', help='compression level: 1 (lowest quality) to 4 (highest), or all (default: all)',
                         required=False, default='all')
 

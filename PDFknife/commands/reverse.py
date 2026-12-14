@@ -7,7 +7,7 @@ from PDFknife import reverse
 def main():
     parser = argparse.ArgumentParser(
         description='Reverse page order of a PDF',
-        epilog='Uses pdftk or pdfjam. Last page becomes first, etc.')
+        epilog='Last page becomes first, etc.')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')

@@ -7,7 +7,7 @@ from PDFknife import trim
 def main():
     parser = argparse.ArgumentParser(
         description='Trim (crop) edges of PDF pages',
-        epilog='Uses pdfjam --trim --clip. All values in millimetres.')
+        epilog='All values in millimetres.')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')

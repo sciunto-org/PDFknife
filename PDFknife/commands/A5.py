@@ -7,7 +7,7 @@ from PDFknife import A5
 def main():
     parser = argparse.ArgumentParser(
         description='Arrange two A5 pages side by side on A4 paper',
-        epilog='Uses pdfjam. Intended for booklets printed on A5.')
+        epilog='Intended for booklets printed on A5.')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')

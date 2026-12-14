@@ -7,7 +7,7 @@ from PDFknife import cut
 def main():
     parser = argparse.ArgumentParser(
         description='Cut margin marks and toolbox artefacts off a PDF',
-        epilog='Uses mutool. Useful to clean up pages printed with crop/registration marks.')
+        epilog='Useful to clean up pages printed with crop/registration marks.')
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')
