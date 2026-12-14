@@ -9,6 +9,8 @@ UNRELEASED
 * DOC: list ImageMagick as a required engine
 * DOC: pdfknife-even help text now matches its actual behavior
 * MAINT: require pypdf >= 6.21.4 (security)
+* API: drop the -o option from A5, clean, cut, even, margin, recto, reverse, rotate, trim (output is always PREFIX-<input>)
+* NEW: A5, clean, cut, even, margin, recto, reverse, rotate, trim now accept multiple input files
 
 
 2026.08.14.0

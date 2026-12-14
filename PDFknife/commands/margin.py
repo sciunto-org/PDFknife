@@ -11,14 +11,11 @@ def main():
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')
-    parser.add_argument('pdf', metavar='PDF', help='input PDF file')
+    parser.add_argument('pdf', metavar='PDF', nargs='+', help='input PDF file(s)')
     parser.add_argument('-m',
                         default=10,
                         type=float,
                         help='margin width in millimetres (default: 10)')
-    parser.add_argument('-o',
-                        required=False, default=None,
-                        help='output PDF file (default: MARGIN-<input>)')
     args = parser.parse_args()
 
     logger = setup_logging(args.debug)
@@ -26,4 +23,5 @@ def main():
 
     available_engines = find_available_engine(engines=('pdfjam',))
     logger.debug(f'Available engine: {available_engines}')
-    margin(args.pdf, margin=args.m, output=args.o)
+    for f in args.pdf:
+        margin(f, margin=args.m)

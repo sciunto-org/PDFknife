@@ -11,9 +11,7 @@ def main():
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')
-    parser.add_argument('pdf', metavar='PDF', help='input PDF file')
-    parser.add_argument('-o', help='output PDF file (default: REVERSE-<input>)',
-                        required=False, default=None)
+    parser.add_argument('pdf', metavar='PDF', nargs='+', help='input PDF file(s)')
     args = parser.parse_args()
 
     logger = setup_logging(args.debug)
@@ -22,4 +20,5 @@ def main():
     available_engines = find_available_engine(engines=('pdftk', 'pdfjam'))
     logger.debug(f'Available engine: {available_engines}')
 
-    reverse(args.pdf, output=args.o, engine=available_engines[0])
+    for f in args.pdf:
+        reverse(f, engine=available_engines[0])

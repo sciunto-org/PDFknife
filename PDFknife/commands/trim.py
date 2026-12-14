@@ -11,10 +11,7 @@ def main():
     parser.add_argument('--version', action='version', version=__version__)
     parser.add_argument('-d', '--debug', action='store_true',
                         default=False, help='enable debug logging')
-    parser.add_argument('pdf', metavar='PDF', help='input PDF file')
-    parser.add_argument('-o',
-                        required=False, default=None,
-                        help='output PDF file (default: TRIMMED-<input>)')
+    parser.add_argument('pdf', metavar='PDF', nargs='+', help='input PDF file(s)')
     parser.add_argument('--top',
                         required=False, default=0, type=float,
                         help='amount to trim from top in mm (default: 0)')
@@ -34,7 +31,7 @@ def main():
 
     available_engines = find_available_engine(engines=('pdfjam',))
     logger.debug(f'Available engine: {available_engines}')
-    trim(args.pdf,
-         top=args.top, bottom=args.bottom,
-         right=args.right, left=args.left,
-         output=args.o)
+    for f in args.pdf:
+        trim(f,
+             top=args.top, bottom=args.bottom,
+             right=args.right, left=args.left)
