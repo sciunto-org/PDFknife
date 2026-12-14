@@ -1,3 +1,14 @@
+UNRELEASED
+============
+
+* FIX: shrink default output path (now next to the input file, prefix SHRUNK-)
+* FIX: split rewritten with pypdf (gs crashed on the %05d output pattern)
+* FIX: version is kept in sync by bumpver
+* MAINT: recto uses default output path like other tools
+* MAINT: drop obsolete file headers, MANIFEST.in
+* DOC: list ImageMagick as a required engine
+
+
 2026.08.14.0
 ============
 

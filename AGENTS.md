@@ -15,7 +15,7 @@ No test suite, no lint/format/typecheck config, no CI. Manual verification with 
 
 Tools `subprocess.run` external binaries; install them on the system to test:
 
-- `gs` (ghostscript): clean, shrink, merge, split
+- `gs` (ghostscript): clean, shrink, merge
 - `pdfjam`: A5, margin, trim, merge, reverse, recto
 - `mutool` (mupdf-tools): cut, extract
 - `pdftk` / `pdfunite` (poppler): merge, reverse (alternative engines)
@@ -27,7 +27,7 @@ Tools `subprocess.run` external binaries; install them on the system to test:
 
 Two layers per tool — change both:
 
-- `PDFknife/<tool>.py` — the implementation function, e.g. `def tool(filename, output=None, *, engine=...)`. Default output path via `default_output(PREFIX, filename)` from `PDFknife/_utils.py`. Pure `pypdf` tools (even, rotate, tearpages) have no engine parameter.
+- `PDFknife/<tool>.py` — the implementation function, e.g. `def tool(filename, output=None, *, engine=...)`. Default output path via `default_output(PREFIX, filename)` from `PDFknife/_utils.py`. Pure `pypdf` tools (even, rotate, split, tearpages) have no engine parameter.
 - `PDFknife/commands/<tool>.py` — argparse `main()` that calls the function. Conventions: `--version`, `-d/--debug`, positional `pdf`, optional `-o` output.
 
 Wiring for a new tool: `[project.scripts]` entry in `pyproject.toml` (`pdfknife-<tool> = "PDFknife.commands.<tool>:main"`), export in `PDFknife/__init__.py`, entry in the README tool list, CHANGELOG entry.

@@ -5,6 +5,7 @@ import tempfile
 import os.path
 
 
+from ._utils import default_output
 from .merge import merge
 from .split import split
 
@@ -34,7 +35,7 @@ def recto(filename, output=None, *, engine='pdfjam'):
     pages = [os.path.join(dirpath, name) for name in os.listdir(dirpath)]
 
     if output is None:
-        output = 'RECTO-' + filename
+        output = default_output('RECTO', filename)
 
     merge(sorted(pages), output=output)
 

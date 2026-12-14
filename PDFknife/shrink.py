@@ -1,8 +1,8 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
 
 import subprocess
 import logging
+
+from ._utils import default_output
 
 logger = logging.getLogger()
 
@@ -25,7 +25,7 @@ def shrink(filenames, level='printer'):
 
     for level in levels:
         for filename in filenames:
-            output = 'shrinked-' + level + '-' + filename
+            output = default_output(f'SHRUNK-{level}', filename)
             command = ['gs',
                        '-sDEVICE=pdfwrite',
                        '-dCompatibilityLevel=1.4',

@@ -7,6 +7,7 @@ A Swiss Army Knife sort of python scripts collection to manipulate PDFs. It reli
 * pdfunite (poppler)
 * ghostscript
 * mupdf-tools
+* ImageMagick
 
 
 # Install

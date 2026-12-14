@@ -1,4 +1,4 @@
-__version__ = '2026.07.27.0'
+__version__ = '2026.08.14.0'
 
 
 from .A5 import A5

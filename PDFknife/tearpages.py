@@ -1,7 +1,5 @@
-#!/usr/bin/env python
-# -*- coding: utf-8 -*-
 # Author: Francois Boulogne
-# License: GPLv3
+# License: BSD-3-Clause
 
 import shutil
 import tempfile
